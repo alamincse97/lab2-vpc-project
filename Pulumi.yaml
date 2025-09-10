@@ -1,0 +1,11 @@
+name: lab2-vpc-aws
+description: this lab2 vpc aws
+runtime:
+  name: nodejs
+  options:
+    typescript: false
+    packagemanager: npm
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-javascript
